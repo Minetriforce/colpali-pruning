@@ -1,0 +1,22 @@
+[project]
+name = "colpali-pruning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Minetriforce", email = "jonathand.ngo.65@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "colpali-engine>=0.3.18",
+    "datasets>=5.2.0",
+    "pillow>=13.0.0",
+    "pyprojroot>=0.3.0",
+]
+
+[project.scripts]
+colpali-pruning = "colpali_pruning:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
